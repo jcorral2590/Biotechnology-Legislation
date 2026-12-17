@@ -27,12 +27,14 @@ No se admiten fuentes secundarias o informales (como Wikipedia, blogs, notas de 
 ### 3. Cómo proponer una adición o modificación
 
 1. **Inicia sesión en GitHub** (no se admiten contribuciones anónimas).
-2. Navega hasta la carpeta correspondiente (`Legislations/<País>` o `Notes_Biotech_Cases`).
-3. Haz clic en **Add file → Upload files** y sube el documento.
+2. **Crea una copia propia (*Fork*):** en la esquina superior derecha del repositorio, haz clic en **Fork → Create fork**. *(Si ya fuiste añadido como colaborador en el repositorio, omite este paso.)*
+3. Dentro de **tu copia** (o del repositorio original si eres colaborador), navega hasta la carpeta correspondiente (`Legislations/<País>` o `Notes_Biotech_Cases`).
+4. Haz clic en **Add file → Upload files** y sube el documento.
    * Si se trata de la **actualización o corrección** de un archivo ya existente, conserva exactamente el mismo nombre para mantener el historial vinculado.
    * Usa **nombres de archivo cortos y claros** (por ejemplo: `EAU_Cabinet_Resolution_15_2023.pdf`) para evitar errores de descarga en Windows.
-4. Al guardar el cambio, GitHub creará automáticamente una propuesta (*Pull Request*). **Completa todos los campos de la plantilla obligatoria** indicando qué se modificó, por qué y el enlace directo a la fuente primaria oficial.
-5. Envía el *Pull Request*. Tu usuario, la fecha y los archivos afectados quedarán registrados de forma permanente en el historial del repositorio.
+5. Guarda el cambio con **Commit changes** (esto lo registra en tu copia sin alterar todavía el repositorio principal).
+6. **Envía la propuesta (*Pull Request*):** en la parte superior de tu copia, haz clic en **Contribute → Open pull request** *(o ve a la pestaña **Pull requests** de este repositorio → **New pull request → compare across forks**)*.
+7. **Completa todos los campos de la plantilla obligatoria** indicando qué se modificó, por qué y el enlace directo a la fuente primaria oficial, y pulsa **Create pull request**. Tu usuario, la fecha y los archivos afectados quedarán registrados de forma permanente en el historial del repositorio.
 
 ### 4. Criterios de revisión y aprobación
 
@@ -73,12 +75,14 @@ Secondary or informal sources (such as Wikipedia, blogs, news articles, or comme
 ### 3. How to propose an addition or update
 
 1. **Sign in to GitHub** (anonymous contributions are not permitted).
-2. Navigate to the relevant folder (`Legislations/<Country>` or `Notes_Biotech_Cases`).
-3. Click **Add file → Upload files** and upload your document.
+2. **Create your own copy (*Fork*):** in the upper-right corner of the repository, click **Fork → Create fork**. *(If you have already been added as a collaborator, skip this step.)*
+3. Inside **your fork** (or the main repository if you are a collaborator), navigate to the relevant folder (`Legislations/<Country>` or `Notes_Biotech_Cases`).
+4. Click **Add file → Upload files** and upload your document.
    * When **updating or correcting** an existing file, keep the exact same filename so its version history remains linked.
    * Use **short, clear filenames** (e.g., `UAE_Cabinet_Resolution_15_2023.pdf`) to prevent download and extraction errors on Windows.
-4. When saving, GitHub will automatically generate a **Pull Request**. **Complete every field in the required template**, specifying what changed, why, and the direct link to the official primary source.
-5. Submit the Pull Request. Your username, timestamp, and affected files will be permanently recorded in the repository history.
+5. Save with **Commit changes** (this saves only to your fork without altering the main repository yet).
+6. **Submit a proposal (*Pull Request*):** at the top of your fork, click **Contribute → Open pull request** *(or go to the **Pull requests** tab of this repository → **New pull request → compare across forks**)*.
+7. **Complete every field in the required template**, specifying what changed, why, and the direct link to the official primary source, then click **Create pull request**. Your username, timestamp, and affected files will be permanently recorded in the repository history.
 
 ### 4. Review and approval criteria
 
