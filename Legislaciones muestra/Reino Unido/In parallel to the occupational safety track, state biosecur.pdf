@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFzh68hJDqQNbpNomEXGaAfAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM4GqqszuzZw9VgaaWAgEQgDsBq+dYEYpwMrxOqwfBRqOj2gDsciOwb2+nuPKi/VbhYYiHGVvSspVZlwLM6HjBgT9//BX0o1Y+J3q3EA==",
+          "iv":"NC42cABojgAAeIja",
+          "context":"VIJIpvOIgLIhAm86UjllHQ7LYkkKFixLgeBy74t7+j/kZ5bvrgdM/IsF9rHyFhpEO19h4t0puQspmK19PTZbmTeBLnUURoCaymjoUVpE1mFNxiQ9iI+aNtYgKFZTjfcGJLgT2caMPUV8qI9ZfyV21p4Y3D1h7sx7/n2v720TDz5e93ZcGTr24iPZGb+7pSglKzLxb1SEXT5cT1+0r91mwDn5aLyJHjm7NMCp6JsMyHxESgkWA6akeVe6NRMmuwaXFKB7ppJ/dInkE4ShHlMOoEdX0//KETeeTAxRob8ku4d1YbEAvv9XclqMdmK/eRpdKtGRk1oV8xlDLuTlef2h8+68dT8pT4Imi76bZTaUncQrBBKnrTbKAT5fyDGg79/oYo0NcqpIaIGWmA=="
+};
+    </script>
+    <script src="https://97c89fc5066b.acb88688.ap-southeast-1.token.awswaf.com/97c89fc5066b/19d0ee195efd/ee98e0a82fb7/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>
