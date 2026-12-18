@@ -1,6 +1,6 @@
 name: "Registro académico de descarga (invitación) / Academic download log (invitation)"
 description: "Opcional: cuéntanos quién eres y qué archivos consultaste para registrar el impacto académico de la base. / Optional: share your affiliation and downloaded materials."
-title: "[Descarga] Institución / Institution — Materiales"
+title: "[Descarga] Registro académico"
 labels:
   - "paso-1-descarga"
 body:
