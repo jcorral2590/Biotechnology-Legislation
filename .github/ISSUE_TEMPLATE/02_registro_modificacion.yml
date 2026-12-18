@@ -1,0 +1,101 @@
+name: "Registro de modificación o aporte / Edit or submission log"
+description: "Envía modificaciones a una nota o nuevas legislaciones (.docx / .pdf) con tus datos académicos y detalle de cambios. / Submit case note edits or new legislation (.docx / .pdf) with academic details and change summary."
+title: "[Modificación / Submission] Batch X o País (Country) — Institución / Institution"
+labels:
+  - "paso-2-modificacion"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utiliza este formulario para proponer modificaciones en `Notes_Biotech_Cases/` o agregar/actualizar legislaciones en `Legislations/`.
+        **No se requieren Fork ni ramas.** GitHub no edita archivos `.docx` en el navegador: guarda tus cambios en tu computadora y arrastra el archivo en el campo correspondiente.
+        *Ninguna modificación entra a `main` hasta que `jcorral2590` la revise y valide. Nota de privacidad: al ser un repositorio público, los datos ingresados aquí son visibles públicamente (no incluyas correos personales ni teléfonos).*
+
+        Use this form to propose edits to `Notes_Biotech_Cases/` or add/update legislation in `Legislations/`.
+        **No Fork or branch required.** GitHub does not edit `.docx` files in the browser: save your changes locally and drag and drop the file into the attachment field below.
+        *No submission enters `main` until `jcorral2590` reviews and validates it. Privacy note: in a public repository, entries here are publicly visible (do not include personal email addresses or phone numbers).*
+  - type: input
+    id: issue_paso_1
+    attributes:
+      label: "Número de Issue del registro de descarga (opcional) / Download log Issue number (optional)"
+      description: "Si completaste la invitación de descarga, escribe el número asignado (ej. #3). Si no, déjalo en blanco. / If you completed the download log, enter its Issue number (e.g., #3). Otherwise, leave blank."
+      placeholder: "#3"
+    validations:
+      required: false
+  - type: input
+    id: nombre_completo
+    attributes:
+      label: "Nombre completo / Full name"
+      placeholder: "Ej. / e.g., Ana Pérez López"
+    validations:
+      required: true
+  - type: input
+    id: institucion
+    attributes:
+      label: "Universidad o institución académica / University or academic institution"
+      placeholder: "Ej. / e.g., El Colegio de México / Technical University of Munich"
+    validations:
+      required: true
+  - type: input
+    id: orcid_perfil
+    attributes:
+      label: "ORCID o perfil académico institucional (opcional) / ORCID or institutional academic profile (optional)"
+      placeholder: "https://orcid.org/0000-0000-0000-0000"
+    validations:
+      required: false
+  - type: dropdown
+    id: carpeta_archivo
+    attributes:
+      label: "Archivo modificado o carpeta de destino / Modified file or target folder"
+      options:
+        - "Batch 1 Legal Governance Biosafety Research_.docx"
+        - "Batch 2 Legal Governance Biosafety Research_.docx"
+        - "Batch 3 Legal Governance Biosafety Research_.docx"
+        - "Batch 4 Legal Governance Biosafety Research_.docx"
+        - "Batch 5 Legal Governance Biosafety Research_.docx"
+        - "Batch 6 Legal Governance Biosafety Research_.docx"
+        - "Batch 7 Legal Governance Biosafety Research_.docx"
+        - "Batch 8 Legal Governance Biosafety Research_.docx"
+        - "Batch 9 Legal Governance Biosafety Research_.docx"
+        - "Batch 10 Legal Governance Biosafety Research_.docx"
+        - "Batch 11 Legal Governance Biosafety Research_.docx"
+        - "Legislations/ (nueva ley o reforma — indicar país abajo / new law or amendment — specify country below)"
+        - "Nueva ficha en Notes_Biotech_Cases/ / New case note in Notes_Biotech_Cases/"
+    validations:
+      required: true
+  - type: input
+    id: fuente_primaria
+    attributes:
+      label: "Enlace(s) a la fuente primaria oficial / Official primary-source URL(s)"
+      description: "Gacetas oficiales, sitios gubernamentales o parlamentarios, o revistas arbitradas. / Official gazettes, government or parliament repositories, or peer-reviewed journals."
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: detalle_cambios
+    attributes:
+      label: "Detalle exacto de los cambios realizados y justificación / Exact changes made and rationale"
+      description: "Indica sección, país, párrafo o dato modificado y por qué (si es una ley nueva en Legislations/, indica país, título oficial completo y año). / Specify section, country, paragraph, or field modified and why (for new legislation in Legislations/, include country, full official title, and year)."
+      placeholder: |
+        Sección o país / Section or country: ...
+        Dato o texto previo / Previous text or data: ...
+        Cambio propuesto / Proposed change: ...
+        Motivo / Rationale: ...
+    validations:
+      required: true
+  - type: textarea
+    id: archivo_adjunto
+    attributes:
+      label: "Archivo modificado (.docx o .pdf) / Modified file (.docx or .pdf)"
+      description: "Arrastra y suelta aquí tu archivo (conserva exactamente el mismo nombre si reemplaza una ficha existente; límite habitual de GitHub ~25 MB). / Drag and drop your file here (keep the exact same filename if replacing an existing note; typical GitHub attachment limit ~25 MB)."
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmacion_modificacion
+    attributes:
+      label: "Confirmaciones obligatorias / Required confirmations"
+      options:
+        - label: "Mis cambios se basan exclusivamente en fuentes primarias oficiales. / My changes rely exclusively on official primary sources."
+          required: true
+        - label: "Mis datos de autoría e institución son reales y no eliminé secciones ajenas a la modificación descrita. / My authorship and institutional details are accurate and I did not delete unrelated sections."
+          required: true
