@@ -1,0 +1,57 @@
+name: "Registro académico de descarga (invitación) / Academic download log (invitation)"
+description: "Opcional: cuéntanos quién eres y qué archivos consultaste para registrar el impacto académico de la base. / Optional: share your affiliation and downloaded materials."
+title: "[Descarga] Institución / Institution — Materiales"
+labels:
+  - "paso-1-descarga"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por consultar **Biotechnology-Legislation**. Te invitamos a dejar este breve registro para documentar el uso académico de la base de datos (te tomará menos de un minuto).
+        Si después deseas proponer cambios en alguna nota o agregar una ley, conserva el **número de este Issue** (ej. `#3`) para vincularlo en tu envío.
+        *Nota de privacidad: al ser un repositorio público, la información ingresada aquí es visible públicamente (no incluyas correos personales ni teléfonos).*
+
+        Thank you for using **Biotechnology-Legislation**. We invite you to complete this brief log to help track academic reuse of the database.
+        If you later propose edits or new legislation, keep this **Issue number** (e.g., `#3`) to reference it in your submission.
+        *Privacy note: in a public repository, entries here are publicly visible (do not include personal emails or phone numbers).*
+  - type: input
+    id: nombre_completo
+    attributes:
+      label: "Nombre completo / Full name"
+      placeholder: "Ej. Ana Pérez López"
+    validations:
+      required: true
+  - type: input
+    id: institucion
+    attributes:
+      label: "Universidad o institución académica / University or academic institution"
+      placeholder: "Ej. El Colegio de México / Technical University of Munich"
+    validations:
+      required: true
+  - type: input
+    id: orcid_perfil
+    attributes:
+      label: "ORCID o perfil académico institucional (opcional) / ORCID or institutional profile (optional)"
+      placeholder: "https://orcid.org/0000-0000-0000-0000"
+    validations:
+      required: false
+  - type: dropdown
+    id: materiales
+    attributes:
+      label: "¿Qué materiales descargaste o planeas descargar? / Which materials did you download?"
+      multiple: true
+      options:
+        - "Prompts metodológicos (Prompt 1.0–3.0 Gemini.pdf)"
+        - "Tabla comparativa de países (Ranking Worls in data english.docx)"
+        - "Legislaciones (Legislations/)"
+        - "Fichas de casos (Notes_Biotech_Cases/)"
+        - "Repositorio completo (Download ZIP)"
+    validations:
+      required: true
+  - type: input
+    id: detalle_materiales
+    attributes:
+      label: "País(es), lote(s) o propósito breve (opcional) / Country(ies), batch(es), or brief purpose (optional)"
+      placeholder: "Ej. Batch 1 y 3; Legislations/Alemania; revisión para tesis o artículo"
+    validations:
+      required: false
