@@ -2,7 +2,7 @@
 
 Base de datos comparativa de legislación sobre biotecnología, bioseguridad y seguridad nacional / Comparative database of biotechnology, biosafety, and national security legislation.
 
-**Autor y administrador / Author & Maintainer:** Juan Carlos Corral Lara (`jcorral2590`) — El Colegio de México
+**Autor y administrador / Author & Maintainer:** Juan Carlos Corral Lara (`jcorral2590`) 
 
 [Español](#español) · [English](#english)
 
