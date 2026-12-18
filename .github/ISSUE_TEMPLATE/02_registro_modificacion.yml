@@ -8,7 +8,7 @@ body:
     id: autor_institucion
     attributes:
       label: "Nombre e institución / Name & institution"
-      placeholder: "Ana Pérez — El Colegio de México (ORCID opcional / optional; sin correo / no email)"
+      placeholder: "Ej. Ana Pérez — El Colegio de México (ORCID opcional / optional; sin correo ni teléfono / no email or phone)"
     validations:
       required: true
   - type: textarea
@@ -29,6 +29,6 @@ body:
     id: adjuntos
     attributes:
       label: "Adjunta tus archivos (.pdf y/o .docx) / Attach files (.pdf and/or .docx)"
-      description: "Puedes subir varios archivos a la vez arrastrándolos aquí o haciendo clic en el enlace inferior (~25 MB c/u). Quedarán en revisión antes de aparecer en las carpetas. / Drag and drop or click below to attach multiple files (~25 MB each). Files are reviewed before appearing in repository folders."
+      description: "Puedes adjuntar varios archivos a la vez arrastrándolos desde tu carpeta o pulsando el enlace inferior (25 MB máx. por archivo). Quedarán en revisión antes de aparecer en las carpetas. / Drag and drop multiple files here or click the link below (25 MB max per file). Files are reviewed before appearing in repository folders."
     validations:
       required: true
