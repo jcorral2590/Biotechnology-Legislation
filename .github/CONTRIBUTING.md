@@ -6,102 +6,88 @@
 
 ## Español
 
-Gracias por tu interés en contribuir a **Biotechnology-Legislation**. Este documento establece las reglas de trazabilidad académica, verificación documental y envío de aportes.
+Gracias por contribuir a **Biotechnology-Legislation**. Estas reglas mantienen la trazabilidad académica y la calidad documental del repositorio con el menor número de pasos posible.
 
-### 1. Principios de participación y privacidad
+### 1. Acceso y privacidad
 
-* **Autoría identificable:** toda propuesta de adición o modificación requiere cuenta de GitHub, nombre completo y universidad o institución académica declarada (se recomienda incluir ORCID o enlace a perfil académico institucional para facilitar la verificación).
-* **Repositorio público y privacidad:** los registros enviados mediante **Issues** quedan visibles públicamente. No incluyas correos electrónicos personales, teléfonos ni datos privados.
-* **Control editorial en `main`:** la rama principal está protegida. Ningún documento entra a la base pública sin revisión y aprobación previa de `jcorral2590`.
+* **Descarga libre:** no necesitas cuenta de GitHub para consultar ni descargar archivos.
+* **Autoría identificable en aportes:** los formularios requieren cuenta de GitHub. Para subir o modificar documentos debes indicar tu nombre completo e institución académica (ORCID opcional).
+* **Repositorio público:** las respuestas enviadas mediante los formularios son públicas. No incluyas correos electrónicos personales ni números telefónicos.
+* **Revisión editorial:** ningún archivo aparece de inmediato en las carpetas del repositorio; `jcorral2590` revisa cada envío antes de incorporarlo a la base pública.
 
-### 2. Política de fuentes primarias
+### 2. Fuentes primarias
 
-* **Fuentes admitidas:** repositorios legislativos oficiales, gacetas o boletines oficiales, sitios gubernamentales o parlamentarios, tratados u organismos internacionales oficiales y revistas académicas arbitradas.
-* **Fuentes excluidas:** blogs, notas de prensa no oficiales, wikis colaborativas y resúmenes comerciales. Todo dato modificado debe enlazar directamente a su fuente primaria correspondiente.
+* **Fuentes admitidas:** repositorios legislativos estatales, gacetas oficiales, portales gubernamentales o parlamentarios, organismos internacionales oficiales y revistas académicas arbitradas.
+* **Fuentes excluidas:** blogs, wikis colaborativas y resúmenes comerciales. Todo documento o modificación debe incluir el enlace directo a su fuente oficial.
 
-### 3. Invitación al registro académico de descarga (opcional)
+### 3. Registrar tu descarga (opcional)
 
-Si consultas o descargas archivos de este repositorio (`Prompt 1.0–3.0 Gemini.pdf`, `Ranking Worls in data english.docx`, `Legislations/` o `Notes_Biotech_Cases/`), te invitamos a registrarlo en:
+Si usas los materiales del repositorio (`Prompt 1.0–3.0 Gemini.pdf`, `Ranking Worls in data english.docx`, `Legislations/` o `Notes_Biotech_Cases/`) para investigación o docencia, te invitamos a dejar constancia en menos de un minuto en:
 
-**[Issues → Registro académico de descarga (invitación)](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)**
+**[Abrir registro de descarga](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new?template=01_registro_descarga.yml)**
 
-Este registro es voluntario y ayuda a documentar el uso académico del proyecto. Si más adelante propones modificaciones, conserva el número de Issue generado (p. ej. `#3`) para vincularlo en tu envío.
+Solo pide tu **nombre e institución** y **qué descargaste**.
 
-### 4. Cómo enviar modificaciones o nuevas legislaciones (obligatorio)
+### 4. Cómo subir legislaciones o modificar notas
 
-El canal principal para contribuir es el formulario estructurado de **Issues** (no se requieren *Fork* ni creación manual de ramas):
+* **Si solo subes una ley nueva (`Legislations/`):** ten listo tu archivo `.pdf` con un nombre corto, descriptivo y sin caracteres especiales (p. ej., `DEU_GenTG_1990.pdf`), junto con su enlace oficial.
+* **Si modificas una ficha (`Notes_Biotech_Cases/`):** descárgala primero, haz los cambios en Word en tu computadora (sin alterar secciones ajenas a tu aporte) y guárdala conservando **exactamente el mismo nombre de archivo**.
 
-1. Abre **[Issues → New issue](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)** y selecciona **Registro de modificación o aporte / Edit or submission log**.
-2. Completa los campos obligatorios:
-   * Nombre completo.
-   * Universidad o institución académica *(ORCID o perfil institucional opcional)*.
-   * Número de Issue del registro de descarga *(opcional)*.
-   * Archivo modificado (`Batch 1`–`Batch 11`) o carpeta de destino (`Legislations/` o nueva ficha en `Notes_Biotech_Cases/`).
-   * Enlace(s) directo(s) a la fuente primaria oficial.
-   * Detalle exacto de qué se modificó o agregó (sección, país, dato previo, cambio propuesto y motivo).
-   * Archivo adjunto `.docx` o `.pdf` arrastrado dentro del recuadro *(límite habitual en GitHub ~25 MB; si lo supera, pega un enlace oficial de descarga)*.
-3. Marca las confirmaciones de veracidad y fuente primaria, y pulsa **Submit new issue**.
+Luego sigue estos pasos:
 
-### 5. Reglas de archivo para `.docx` y `.pdf`
+1. Abre el **[formulario de aporte](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new?template=02_registro_modificacion.yml)** *(si no has iniciado sesión, GitHub te pedirá entrar a tu cuenta)*.
+2. Completa los campos:
+   * **Nombre e institución** *(ORCID opcional; sin correo ni teléfono)*.
+   * **¿Qué archivos subes y cuál es la fuente oficial?** *(indica país y ley para `Legislations/`, y/o el `Batch` para `Notes_Biotech_Cases/`, con sus enlaces oficiales)*.
+   * **Cambios hechos a las notas** *(opcional: solo si editaste alguna ficha; déjalo en blanco si únicamente subes legislación nueva)*.
+   * **Adjunta tus archivos (`.pdf` y/o `.docx`):** puedes subir varios archivos a la vez arrastrándolos desde tu carpeta o pulsando el enlace que aparece debajo del recuadro *(25 MB máx. por archivo; si algún archivo supera ese tamaño, pega el enlace oficial de descarga)*.
+3. Haz clic en el botón verde de envío (`Create` / `Submit new issue`).
 
-* **Edición local de fichas (`.docx`):** GitHub no edita documentos de Word en el navegador. Descarga la ficha, edítala en tu computadora (sin alterar secciones ajenas al cambio descrito) y guárdala conservando **exactamente el mismo nombre de archivo** para preservar el historial de versiones.
-* **Nuevas legislaciones (`.pdf`):** utiliza nombres cortos, descriptivos y sin caracteres especiales para evitar errores de descarga o extracción en Windows (por ejemplo: `DEU_GenTG_1990.pdf` o `UAE_Cabinet_Resolution_15_2023.pdf`).
+### 5. Revisión e integración
 
-### 6. Proceso de revisión, verificación e integración
-
-* Los formularios obligan a completar todos los campos requeridos, pero GitHub no verifica de forma automática la filiación institucional ni el contenido legal.
-* `jcorral2590` revisa manualmente cada Issue comprobando: (a) coherencia de los datos académicos y perfil/ORCID cuando esté disponible, (b) validez de las fuentes primarias oficiales y (c) precisión e integridad del archivo adjunto frente a la versión vigente.
-* **Si el aporte es aprobado:** se integra a la rama `main` mediante un *commit* que registra el número de Issue, el nombre del contribuyente y su institución, y se cierra el Issue con una nota de confirmación.
-* **Si faltan fuentes, datos obligatorios o se requieren ajustes:** se deja un comentario en el mismo Issue solicitando corrección o explicando el motivo del cierre.
+`jcorral2590` revisa manualmente la afiliación declarada, la validez de la fuente primaria y los archivos adjuntos frente a la versión vigente. Si el aporte se aprueba, se integra a las carpetas públicas dejando constancia del autor e institución en el historial de cambios. Si falta respaldo oficial o se requiere algún ajuste, se deja un comentario en el mismo registro.
 
 ---
 
 ## English
 
-Thank you for your interest in contributing to **Biotechnology-Legislation**. This document outlines the rules for academic traceability, documentary verification, and submissions.
+Thank you for contributing to **Biotechnology-Legislation**. These guidelines maintain academic traceability and documentary rigor while keeping the process as simple as possible.
 
-### 1. Participation principles and privacy
+### 1. Access and privacy
 
-* **Identifiable authorship:** every addition or edit requires a GitHub account, full name, and stated university or academic institution (providing an ORCID or institutional profile URL is recommended to assist verification).
-* **Public repository and privacy:** entries submitted through **Issues** are publicly visible. Do not include personal email addresses, phone numbers, or other private contact data.
-* **Editorial control on `main`:** the main branch is protected. No submission enters the published database without prior review and approval by `jcorral2590`.
+* **Open download:** no GitHub account is required to browse or download files.
+* **Identifiable authorship for submissions:** forms require a GitHub account. Uploading or editing documents requires your full name and academic institution (ORCID optional).
+* **Public repository:** entries submitted through the forms are publicly visible. Do not include personal email addresses or phone numbers.
+* **Editorial review:** no file appears immediately in repository folders; `jcorral2590` reviews every submission before adding it to the public database.
 
-### 2. Primary-source policy
+### 2. Primary sources
 
-* **Accepted sources:** official legislative repositories, official gazettes, government or parliamentary portals, official international organizations or treaties, and peer-reviewed academic journals.
-* **Excluded sources:** blogs, unofficial news summaries, collaborative wikis, and commercial briefs. Every modified claim or record must link directly to its official primary source.
+* **Accepted sources:** state legislative repositories, official gazettes, government or parliamentary portals, official international organizations, and peer-reviewed academic journals.
+* **Excluded sources:** blogs, collaborative wikis, and commercial summaries. Every document or edit must link directly to its official source.
 
-### 3. Academic download log invitation (optional)
+### 3. Log your download (optional)
 
-If you browse or download materials from this repository (`Prompt 1.0–3.0 Gemini.pdf`, `Ranking Worls in data english.docx`, `Legislations/`, or `Notes_Biotech_Cases/`), we invite you to log it at:
+If you use repository materials (`Prompt 1.0–3.0 Gemini.pdf`, `Ranking Worls in data english.docx`, `Legislations/`, or `Notes_Biotech_Cases/`) for research or teaching, we invite you to log it in under a minute at:
 
-**[Issues → Academic download log (invitation)](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)**
+**[Open download log](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new?template=01_registro_descarga.yml)**
 
-This log is voluntary and helps track academic reuse of the database. If you later propose modifications, keep the assigned Issue number (e.g., `#3`) to reference it in your submission.
+It only asks for your **name and institution** and **what you downloaded**.
 
-### 4. How to submit edits or new legislation (required)
+### 4. How to upload legislation or edit case notes
 
-The primary contribution channel is the structured **Issue** form (no *Fork* or manual branch setup is required):
+* **If uploading new legislation only (`Legislations/`):** prepare your `.pdf` with a short, clear filename without special characters (e.g., `DEU_GenTG_1990.pdf`) and its official source link.
+* **If editing a case note (`Notes_Biotech_Cases/`):** download it first, edit it locally in Word (without altering unrelated sections), and save it under the **exact same filename**.
 
-1. Open **[Issues → New issue](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)** and select **Registro de modificación o aporte / Edit or submission log**.
-2. Fill out every required field:
-   * Full name.
-   * University or academic institution *(ORCID or institutional profile optional)*.
-   * Download log Issue number *(optional)*.
-   * Modified file (`Batch 1`–`Batch 11`) or target folder (`Legislations/` or new note in `Notes_Biotech_Cases/`).
-   * Direct link(s) to the official primary source.
-   * Exact summary of what was changed or added (section, country, previous text or data, proposed change, and rationale).
-   * Attached `.docx` or `.pdf` file dragged into the attachment field *(GitHub Issues typically limit attachments to ~25 MB; if larger, paste an official download link)*.
-3. Check the accuracy and primary-source confirmations and click **Submit new issue**.
+Then follow these steps:
 
-### 5. File rules for `.docx` and `.pdf`
+1. Open the **[submission form](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new?template=02_registro_modificacion.yml)** *(GitHub will ask you to sign in if you are not already signed in)*.
+2. Fill in the fields:
+   * **Name and institution** *(ORCID optional; no email or phone number)*.
+   * **Files uploaded and official source URL** *(specify country and statute for `Legislations/`, and/or `Batch` for `Notes_Biotech_Cases/`, with official source links)*.
+   * **Edits made to notes** *(optional: only if you edited a case note; leave blank if uploading new legislation only)*.
+   * **Attach files (`.pdf` and/or `.docx`):** drag and drop multiple files from your folder or click the link directly below the box *(25 MB max per file; if a file exceeds that limit, paste the official download URL)*.
+3. Click the green submit button (`Create` / `Submit new issue`).
 
-* **Local editing of case notes (`.docx`):** GitHub does not edit Word documents in the browser. Download the note, edit it locally (without altering unrelated sections), and save it using the **exact same filename** to preserve version continuity.
-* **New legislation (`.pdf`):** use short, descriptive filenames without special characters to prevent download or extraction errors on Windows (e.g., `DEU_GenTG_1990.pdf` or `UAE_Cabinet_Resolution_15_2023.pdf`).
+### 5. Review and integration
 
-### 6. Review, verification, and integration process
-
-* Issue forms require fields to be completed, but GitHub does not automatically verify institutional affiliation or legal accuracy.
-* `jcorral2590` manually reviews each submission for: (a) consistency of academic details and profile/ORCID when provided, (b) validity of the official primary sources, and (c) accuracy and integrity of the attached file against the current version.
-* **If approved:** the file is integrated into `main` with a commit referencing the Issue number, contributor name, and institution, and the Issue is closed with a confirmation note.
-* **If sources, required fields, or revisions are missing:** a comment is posted in the same Issue requesting updates or explaining why it was closed.
+`jcorral2590` manually reviews stated affiliation, primary-source validity, and attached files against the current version. Approved submissions are integrated into the public folders crediting author and institution in the change history. If official sources are missing or adjustments are needed, a comment is posted on the same record.
