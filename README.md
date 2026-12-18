@@ -27,7 +27,7 @@ El repositorio opera bajo un esquema de **acceso abierto con trazabilidad acadé
 | [`Prompt 1.0 Gemini.pdf`](./Prompt%201.0%20Gemini.pdf) | Documento metodológico de referencia (versión 1.0). |
 | [`Prompt 2.0 Gemini.pdf`](./Prompt%202.0%20Gemini.pdf) | Documento metodológico de referencia (versión 2.0). |
 | [`Prompt 3.0 Gemini.pdf`](./Prompt%203.0%20Gemini.pdf) | Documento metodológico de referencia (versión 3.0). |
-| [`Ranking Worls in data english.docx`](./Ranking%20Worls%20in%20data%20english.docx) | Tabla comparativa de países. |
+| [`Ranking World in Data english version.docx`](./Ranking%20Worls%20in%20data%20english.docx) | Tabla comparativa de países. |
 | [`.github/`](./.github) | Guía de contribución (`CONTRIBUTING.md`), plantillas de registro en `ISSUE_TEMPLATE/` y plantilla de Pull Request. |
 
 ---
@@ -97,7 +97,7 @@ The repository operates under an **open-access model with academic traceability*
 | [`Prompt 1.0 Gemini.pdf`](./Prompt%201.0%20Gemini.pdf) | Methodological reference prompt (version 1.0). |
 | [`Prompt 2.0 Gemini.pdf`](./Prompt%202.0%20Gemini.pdf) | Methodological reference prompt (version 2.0). |
 | [`Prompt 3.0 Gemini.pdf`](./Prompt%203.0%20Gemini.pdf) | Methodological reference prompt (version 3.0). |
-| [`Ranking Worls in data english.docx`](./Ranking%20Worls%20in%20data%20english.docx) | Country comparison table. |
+| [`Ranking World in Data english version.docx`](./Ranking%20Worls%20in%20data%20english.docx) | Country comparison table. |
 | [`.github/`](./.github) | Contribution guidelines (`CONTRIBUTING.md`), Issue templates (`ISSUE_TEMPLATE/`), and Pull Request template. |
 
 ---
