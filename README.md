@@ -39,7 +39,7 @@ No se requiere cuenta de GitHub para consultar ni descargar materiales:
 * **Archivo individual:** haz clic sobre el archivo deseado y pulsa **Download raw file** (ícono de descarga en la esquina superior derecha).
 * **Repositorio completo:** en la portada del repositorio, haz clic en el botón verde **Code → Download ZIP**.
 
-**Invitación de registro académico (opcional):** si descargas o consultas los materiales para investigación, docencia o revisión, te invitamos a dejar una huella breve en **[Issues → Registro académico de descarga (invitación)](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)**. Toma menos de un minuto, ayuda a documentar el impacto académico de la base y te asigna un número de Issue (p. ej. `#3`) que puedes citar si más adelante envías modificaciones.
+**Invitación de registro académico (opcional):** si descargas o consultas los materiales para investigación, docencia o revisión, te invito a dejar una huella breve en **[Issues → Registro académico de descarga (invitación)](https://github.com/jcorral2590/Biotechnology-Legislation/issues/new/choose)**. Toma menos de un minuto, ayuda a documentar el impacto académico de la base y te asigna un número de Issue (p. ej. `#3`) que puedes citar si más adelante envías modificaciones.
 
 > *Aviso de privacidad:* al tratarse de un repositorio público, toda información escrita en un Issue queda visible públicamente. No incluyas correos electrónicos personales ni números telefónicos.
 
