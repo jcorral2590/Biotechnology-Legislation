@@ -12,7 +12,6 @@ Base de datos abierta y comparativa de legislación sobre biotecnología y segur
 
 * **[`Legislations/`](./Legislations)** — Documentos legislativos y normativos organizados por país (principalmente en PDF).
 * **[`Notes_Biotech_Cases/`](./Notes_Biotech_Cases)** — Fichas de registro y análisis de los lotes de casos estudiados.
-* **[`Instructions to download or upload.md`](./Instructions%20to%20download%20or%20upload.md)** — Guía complementaria de descarga y carga de archivos.
 * **Documentos metodológicos (raíz, solo lectura):**
   * [`Prompt 1.0 Gemini.pdf`](./Prompt%201.0%20Gemini.pdf)
   * [`Prompt 2.0 Gemini.pdf`](./Prompt%202.0%20Gemini.pdf)
@@ -75,8 +74,6 @@ Open comparative database of biotechnology and national security legislation, ac
 
 * **[`Legislations/`](./Legislations)** — Legislative and regulatory documents organized by country (primarily in PDF format).
 * **[`Notes_Biotech_Cases/`](./Notes_Biotech_Cases)** — Reference and analysis notes for the studied case batches.
-* **[`Instructions to download or upload.md`](./Instructions%20to%20download%20or%20upload.md)** — Complementary guide for downloading and uploading files.
-* **Methodological reference documents (root folder, read-only):**
   * [`Prompt 1.0 Gemini.pdf`](./Prompt%201.0%20Gemini.pdf)
   * [`Prompt 2.0 Gemini.pdf`](./Prompt%202.0%20Gemini.pdf)
   * [`Prompt 3.0 Gemini.pdf`](./Prompt%203.0%20Gemini.pdf)
